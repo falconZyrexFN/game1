@@ -1,0 +1,223 @@
+{
+    "player": {
+        "x": 857.2814439128326,
+        "y": 559.8581602355481,
+        "direction": "down"
+    },
+    "state": {
+        "day": 2,
+        "time": 9.436759999999879,
+        "money": 1,
+        "water": 8,
+        "inventory": {
+            "daisy": 3,
+            "clover": 1,
+            "frost_pine": 1,
+            "ice_moss": 1,
+            "snowflower": 2,
+            "moss_cushion": 1,
+            "lingonberry": 1,
+            "dandelion": 1,
+            "plantain": 1
+        },
+        "tool": "can",
+        "selected_plant": "daisy",
+        "discovered": [
+            "clover",
+            "daisy",
+            "dandelion",
+            "frost_pine",
+            "ice_moss",
+            "lingonberry",
+            "moss_cushion",
+            "plantain",
+            "snowflower"
+        ],
+        "grown": [
+            "daisy"
+        ],
+        "plots": {
+            "22,17": {
+                "plant": null,
+                "watered": false,
+                "mature": false,
+                "rich": false,
+                "super": false
+            }
+        },
+        "spots": [
+            {
+                "biome": "forest",
+                "tx": 9,
+                "ty": 5
+            },
+            {
+                "biome": "forest",
+                "tx": 11,
+                "ty": 2
+            },
+            {
+                "biome": "forest",
+                "tx": 4,
+                "ty": 11
+            },
+            {
+                "biome": "forest",
+                "tx": 4,
+                "ty": 14
+            },
+            {
+                "biome": "forest",
+                "tx": 2,
+                "ty": 1
+            },
+            {
+                "biome": "forest",
+                "tx": 5,
+                "ty": 3
+            },
+            {
+                "biome": "forest",
+                "tx": 3,
+                "ty": 21
+            },
+            {
+                "biome": "meadow",
+                "tx": 35,
+                "ty": 7
+            },
+            {
+                "biome": "meadow",
+                "tx": 33,
+                "ty": 8
+            },
+            {
+                "biome": "meadow",
+                "tx": 15,
+                "ty": 11
+            },
+            {
+                "biome": "meadow",
+                "tx": 23,
+                "ty": 26
+            },
+            {
+                "biome": "meadow",
+                "tx": 16,
+                "ty": 10
+            },
+            {
+                "biome": "meadow",
+                "tx": 23,
+                "ty": 1
+            },
+            {
+                "biome": "meadow",
+                "tx": 26,
+                "ty": 1
+            },
+            {
+                "biome": "winter",
+                "tx": 39,
+                "ty": 25
+            },
+            {
+                "biome": "winter",
+                "tx": 46,
+                "ty": 11
+            },
+            {
+                "biome": "winter",
+                "tx": 45,
+                "ty": 3
+            },
+            {
+                "biome": "winter",
+                "tx": 35,
+                "ty": 20
+            },
+            {
+                "biome": "winter",
+                "tx": 34,
+                "ty": 11
+            },
+            {
+                "biome": "winter",
+                "tx": 38,
+                "ty": 14
+            },
+            {
+                "biome": "winter",
+                "tx": 44,
+                "ty": 8
+            }
+        ],
+        "explore": {
+            "forest": {
+                "searches": 0,
+                "species": []
+            },
+            "meadow": {
+                "searches": 1,
+                "species": [
+                    "clover"
+                ]
+            },
+            "winter": {
+                "searches": 4,
+                "species": [
+                    "frost_pine",
+                    "ice_moss",
+                    "snowflower"
+                ]
+            }
+        },
+        "bought": {
+            "moss_cushion": 1,
+            "lingonberry": 1,
+            "dandelion": 1,
+            "plantain": 1
+        },
+        "sold": {},
+        "crossed": {},
+        "merchant": {
+            "day": 2,
+            "stock": [
+                {
+                    "id": "moss_cushion",
+                    "price": 11,
+                    "qty": 0
+                },
+                {
+                    "id": "lingonberry",
+                    "price": 13,
+                    "qty": 1
+                },
+                {
+                    "id": "blueberry",
+                    "price": 30,
+                    "qty": 3
+                },
+                {
+                    "id": "dandelion",
+                    "price": 13,
+                    "qty": 1
+                },
+                {
+                    "id": "plantain",
+                    "price": 12,
+                    "qty": 2
+                },
+                {
+                    "id": "hellebore",
+                    "price": 13,
+                    "qty": 3
+                }
+            ]
+        }
+    },
+    "tutorial": {
+        "done": true,
+        "step": 10
+    }
+}
